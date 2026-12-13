@@ -28,14 +28,6 @@ An Android application for estimating monthly electricity bills based on tiered 
 
 ---
 
-## Developer Details
-
-- **Name:** Nurul Syahirah binti Sa'dun
-- **Student ID:** 2023407236
-- **Course:** Ict602
-- **YouTube Demo:** 
-
----
 
 ## Instructions
 
