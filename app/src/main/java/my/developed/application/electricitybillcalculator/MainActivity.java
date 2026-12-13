@@ -161,7 +161,7 @@ public class MainActivity extends AppCompatActivity {
     private void clearFields() {
         etUnits.setText("");
         seekRebate.setProgress(0);
-        tvRebateDisplay.setText("0%s");
+        tvRebateDisplay.setText("0%");
         spinnerMonth.setSelection(0);
         tvTotalCharges.setText("RM 0.00");
         tvFinalCost.setText("RM 0.00");

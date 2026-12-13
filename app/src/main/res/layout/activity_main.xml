@@ -30,38 +30,7 @@
             android:textColor="@color/text_muted"
             android:textSize="14sp" />
 
-        <!-- Helpful Notice / Instruction Card (Required for Rubric) -->
-        <androidx.cardview.widget.CardView
-            android:layout_width="match_parent"
-            android:layout_height="wrap_content"
-            android:layout_marginTop="16dp"
-            app:cardBackgroundColor="@color/accent_pink_light"
-            app:cardCornerRadius="12dp"
-            app:cardElevation="0dp">
 
-            <LinearLayout
-                android:layout_width="match_parent"
-                android:layout_height="wrap_content"
-                android:orientation="vertical"
-                android:padding="14dp">
-
-                <TextView
-                    android:layout_width="wrap_content"
-                    android:layout_height="wrap_content"
-                    android:text="💡 Quick Instructions"
-                    android:textColor="@color/accent_pink_dark"
-                    android:textSize="14sp"
-                    android:textStyle="bold" />
-
-                <TextView
-                    android:layout_width="wrap_content"
-                    android:layout_height="wrap_content"
-                    android:layout_marginTop="4dp"
-                    android:text="1. Select billing month.\n2. Enter electricity unit consumed (1 - 1000 kWh).\n3. Slide to choose your rebate percentage (0% - 5%).\n4. Tap 'Calculate' to see results, then 'Save Record'."
-                    android:textColor="@color/text_dark"
-                    android:textSize="12sp" />
-            </LinearLayout>
-        </androidx.cardview.widget.CardView>
 
         <!-- Input Section Card -->
         <androidx.cardview.widget.CardView
