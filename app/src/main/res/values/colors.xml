@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Primary Pastel Orange / Peach Palette -->
+    <color name="primary_orange">#FF8C66</color>
+    <color name="primary_orange_dark">#E6734B</color>
+    <color name="primary_orange_light">#FFE4D9</color>
+
+    <!-- Accent Pastel Pink Palette -->
+    <color name="accent_pink">#FF8DA1</color>
+    <color name="accent_pink_light">#FFE8ED</color>
+    <color name="accent_pink_dark">#D86B80</color>
+
+    <!-- Neutral & Background Colors -->
+    <color name="bg_cream">#FFF9F6</color>
+    <color name="white">#FFFFFF</color>
+    <color name="card_stroke">#F0DDD5</color>
+
+    <!-- Text Colors -->
+    <color name="text_dark">#2C2523</color>
+    <color name="text_muted">#7D726F</color>
+
+    <!-- Alert / Delete Color -->
+    <color name="danger_red">#E57373</color>
+</resources>
