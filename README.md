@@ -30,10 +30,10 @@ An Android application for estimating monthly electricity bills based on tiered 
 
 ## Developer Details
 
-- **Name:** [Your Name]
-- **Student ID:** [Your Student ID]
-- **Course:** Mobile Technology
-- **YouTube Demo:** [Video Link](YOUR_YOUTUBE_LINK)
+- **Name:** Nurul Syahirah binti Sa'dun
+- **Student ID:** 2023407236
+- **Course:** Ict602
+- **YouTube Demo:** 
 
 ---
 
