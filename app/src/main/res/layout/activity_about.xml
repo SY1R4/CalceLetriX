@@ -86,7 +86,7 @@
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
                     android:autoLink="web"
-                    android:text="https://github.com/yourusername/ElectricityBillApp"
+                    android:text="https://github.com/SY1R4/CalceLetriX.git"
                     android:textColorLink="@color/primary_orange_dark"
                     android:textStyle="bold" />
             </LinearLayout>
